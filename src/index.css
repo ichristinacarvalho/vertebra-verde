@@ -1,0 +1,13 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #1f3529;
+  color: #f4f7f4;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+html { scroll-behavior: smooth;
+}
